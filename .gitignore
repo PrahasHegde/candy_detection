@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# YOLOv8 specific
+.DS_Store
+runs/
+*.pt
+*.onnx
+
+# Datasets (IGNORE YOUR ENTIRE DATASET FOLDER)
+data/
+
+# Jupyter Notebook
+.ipynb_checkpoints

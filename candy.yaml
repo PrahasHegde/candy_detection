@@ -1,0 +1,25 @@
+# Path to the root directory of your dataset
+path: 'my_dataset'  # dataset root dir
+
+# Train/val image directories (relative to 'path')
+train: 'train/images'  # train images (relative to 'path')
+val: 'valid/images'  # val images (relative to 'path')
+
+# --- This is the most important part ---
+
+# Number of classes
+nc: 11
+
+# Class names, in order (as a LIST)
+names:
+  - MMs_peanut        # Class 0
+  - MMs_regular       # Class 1
+  - airheads          # Class 2
+  - gummy_worms       # Class 3
+  - milky_way         # Class 4
+  - nerds             # Class 5
+  - skittles          # Class 6
+  - snickers          # Class 7
+  - starbust          # Class 8
+  - three_musketeers  # Class 9
+  - twizzlers         # Class 10
